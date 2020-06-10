@@ -1,7 +1,8 @@
-# Web Programming ICP1
-## Aarthi Nagireddy
-## 16292448
-## Class ID: 25
+**Web Programming ICP1**
+
+* _Aarthi Nagireddy_
+* _16292448_
+* _Class ID: 25_
 
 > Task 1:
 Creation of HTML document 'index.html' in Webstorm
