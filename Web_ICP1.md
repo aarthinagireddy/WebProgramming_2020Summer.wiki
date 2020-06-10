@@ -9,6 +9,8 @@ Creation of HTML document 'index.html' in Webstorm
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson1/Documentation/Webstorm.png)
 
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson1/Documentation/htmlPage.png?raw=true)
+
 > Task 2:
 Creation of Repository in remote github and cloning it into local machine.
 
