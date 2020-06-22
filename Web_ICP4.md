@@ -21,7 +21,14 @@ JAVASCRIPT
 
 OUTPUT:
 
+Inital page - Asks to hover on any image
+
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%202.4.PNG)
+
+When you hover on any image, particular image and text gets displayed
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%202.5.PNG)
+
 
 Task 2: Create an app which makes the call to the GitHubAPI (https://api.github.com/) and displays the user's account details when any user searched by username.
 
