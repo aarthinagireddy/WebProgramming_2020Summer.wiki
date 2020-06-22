@@ -28,16 +28,25 @@ Task 2: Create an app which makes the call to the GitHubAPI (https://api.github.
 HTML CODE:
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.1.PNG)
+JAVASCRIPT
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.2.PNG)
+
+CSS CODE
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.3.PNG)
 
 
 OUTPUT:
 
+Page that asks for user input for github username:
+
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.4.PNG)
 
+Page that displays Github user details:
+
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.5.PNG)
+
+Page when no github user found:
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.6.PNG)
