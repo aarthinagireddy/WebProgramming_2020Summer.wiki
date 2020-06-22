@@ -10,7 +10,11 @@ HTML CODE:
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%202.1.PNG)
 
+CSS CODE
+
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%202.2.PNG)
+
+JAVASCRIPT
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%202.3.PNG)
 
