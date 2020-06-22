@@ -1,0 +1,39 @@
+Web Programming ICP4
+
+Aarthi Nagireddy
+16292448
+Class ID: 25
+
+Task 1: When the user mouse hovers on the image, it should change the background of the empty frame with relevant images and text. 
+
+HTML CODE:
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%202.1.PNG)
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%202.2.PNG)
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%202.3.PNG)
+
+
+OUTPUT:
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%202.4.PNG)
+
+Task 2: Create an app which makes the call to the GitHubAPI (https://api.github.com/) and displays the user's account details when any user searched by username.
+
+HTML CODE:
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.1.PNG)
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.2.PNG)
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.3.PNG)
+
+
+OUTPUT:
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.4.PNG)
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.5.PNG)
+
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson4/Documentation/task%201.6.PNG)
