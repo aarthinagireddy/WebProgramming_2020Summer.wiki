@@ -24,7 +24,7 @@ OUTPUT:
 
 Inital page - User can enter any task name and add it.
 
-![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson5/Screenprints/Output1.PNG)
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson5/Screenprints/task1_Output1.PNG)
 
 Once users adds the task it is displayed. User can then delete the task or complete it by clicking on respective buttons beside the task.
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson5/Screenprints/task1_Output2.PNG)
