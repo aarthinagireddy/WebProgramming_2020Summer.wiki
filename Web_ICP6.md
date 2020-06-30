@@ -19,7 +19,7 @@ Module Code:
 
 Output:
 
-The FoursquareAPI to get the nearby resturants and EDAMAM API is used to get recipes:
+The Foursquare API is used to get the nearby resturants and EDAMAM API is used to get recipes.
 This is how the application looks like:
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson6/Screenprints/Output1.PNG)
