@@ -4,14 +4,27 @@ Aarthi Nagireddy 16292448
 
 Class ID: 25
 
-Task1: 
+Task: 
 
-Nearby Restaurant using REST API
-Here I am using the FoursquareAPI to get the nearby resturants as per the given food name Application Demo Screenshot:
+Create Application to display Nearby Restaurant using REST API.
+
+HTML Code:
+![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson6/Screenprints/HtmlCode.PNG)
+
+Component Code:
+https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson6/Screenprints/ComponentCode.PNG
+
+Module Code:
+https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson6/Screenprints/ModuleCode.PNG
+
+Output:
+
+The FoursquareAPI to get the nearby resturants and EDAMAM API is used to get recipes:
 This is how the application looks like:
 
+https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson6/Screenprints/Output1.PNG
 
-Here we are searching with the food name "pizza" and the place name "kansas city", so the result gives the restaurants containing the food item pizza
 
+When we search for "pizza" recipe and with venue as "kansas",the app displays the restaurants containing the food item pizza and its recipe.
 
-Here we have included the "NEAR ME" button, which lists down the restaurants containing the corresponding food item near our current loaction
+https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson6/Screenprints/Output2.PNG
