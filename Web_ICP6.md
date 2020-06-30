@@ -1,4 +1,12 @@
-Task2: Nearby Restaurant using REST API
+Web Programming ICP6
+
+Aarthi Nagireddy 16292448
+
+Class ID: 25
+
+Task1: 
+
+Nearby Restaurant using REST API
 Here I am using the FoursquareAPI to get the nearby resturants as per the given food name Application Demo Screenshot:
 This is how the application looks like:
 
