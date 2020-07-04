@@ -13,7 +13,7 @@ User can create and store the details of the book in the database using this pag
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson7/Screenprints/Output_book_create.PNG)
 
-User can view the details of different books on the below page.
+User can view the details of different books on the below page.And also user can edit/delete the details of the book by clicking on required icons.
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Web/Web_Lesson7/Screenprints/Output_book_details.PNG)
 
