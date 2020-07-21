@@ -43,15 +43,23 @@ StorageActivity
 
 Layout Code: Used for layout and design of the android application.
 
-activity_main Layout
+activity_main
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Mobile/Mobile_Lesson4/Screenprints/activity_main.PNG)
 
+activity_location
+
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Mobile/Mobile_Lesson4/Screenprints/activity_location.PNG)
+
+activity_camera
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Mobile/Mobile_Lesson4/Screenprints/activity_camera.PNG)
 
+activity_record
+
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Mobile/Mobile_Lesson4/Screenprints/activity_record.PNG)
+
+activity_storage
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Mobile/Mobile_Lesson4/Screenprints/activity_storage.PNG)
 
@@ -65,7 +73,7 @@ LocateMe Page: displays current location
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Mobile/Mobile_Lesson4/Screenprints/LocateMe.PNG)
 
-Camera Page
+Camera Page: allows user to take photo by accesing camera.
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Mobile/Mobile_Lesson4/Screenprints/Capturephoto1.PNG)
 
@@ -77,11 +85,11 @@ Camera Page
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Mobile/Mobile_Lesson4/Screenprints/CapturePhoto5.PNG)
 
-Audio Record Page
+Audio Record Page: allows user to record audio by accessing microphone and then user can play or stop the recording.
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Mobile/Mobile_Lesson4/Screenprints/AudioRecord.PNG)
 
-Storage Page
+Storage Page: allows user to save and retrieve data.
 
 ![image](https://github.com/aarthinagireddy/WebProgramming_2020Summer/blob/master/2020Summer-Mobile/Mobile_Lesson4/Screenprints/Storage.PNG)
 
